@@ -1,0 +1,1 @@
+Secure package. THIS PACKAGE DOES NOT STORE GMAIL PASSWORDS. Implement OAuth and SMTP for production.
